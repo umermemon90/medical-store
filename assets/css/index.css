@@ -1,0 +1,136 @@
+:root {
+  --medical-primary: #0a8585;
+  --medical-dark: #0d5c75;
+  --medical-light: #e6f4f4;
+  --text-muted: #4a5a5e;
+}
+
+body {
+  background-color: #f8fafb;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+
+.hero-section {
+  min-height: 75vh;
+  background: linear-gradient(135deg, var(--medical-light) 0%, #ffffff 100%);
+}
+
+.text-primary-custom {
+  color: var(--medical-primary);
+}
+
+.hero-text h1 {
+  color: var(--medical-dark);
+}
+
+.hero-img {
+  max-width: 85%;
+  animation: float 4s ease-in-out infinite;
+}
+
+
+.btn-shop, .btn-more {
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-shop {
+  background-color: var(--medical-primary);
+  border: 1.5px solid var(--medical-primary);
+  color: #ffffff;
+}
+
+.btn-shop:hover {
+  background-color: transparent;
+  color: var(--medical-primary);
+}
+
+.btn-more {
+  background-color: transparent;
+  border: 1.5px solid var(--medical-dark);
+  color: var(--medical-dark);
+}
+
+.btn-more:hover {
+  background-color: var(--medical-dark);
+  color: #ffffff;
+}
+
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(10px); }
+}
+
+
+
+
+
+
+
+.footer-section {
+  background: var(--medical-dark);
+  color: #ffffff;
+}
+
+.footer-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer-text, .footer-links a {
+  font-size: 0.95rem;
+  color: #d9f1f1;
+  transition: all 0.2s;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  padding-left: 6px;
+}
+
+.footer-line {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.footer-bottom {
+  font-size: 0.9rem;
+  color: #cfeeee;
+}
+
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-top: 10px;
+  }
+  
+  .navbar-nav .nav-link {
+    padding: 10px !important;
+    text-align: center;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-img {
+    max-width: 70%;
+    margin-top: 20px;
+  }
+}
+

@@ -1,0 +1,130 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f4f8f8;
+            font-family: 'Segoe UI', sans-serif;
+            overflow-x: hidden;
+        }
+
+        
+        .ms-main-wrapper {
+            margin-left: 260px; 
+            padding: 30px;
+            background: #f4f8f8;
+            min-height: 100vh;
+            width: calc(100% - 260px);
+            transition: all 0.3s ease;
+        }
+
+        .ms-container {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .ms-form-card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        
+        .ms-title {
+            color: #0a8585;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid #eaf4f4;
+            padding-bottom: 12px;
+        }
+
+        
+        .ms-label {
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #1a2b2b;
+        }
+
+        .ms-label i {
+            color: #0a8585;
+            font-size: 13px;
+        }
+
+        
+        .form-control {
+            border-radius: 10px;
+            border: 1px solid #d0dddd;
+            padding: 10px 12px;
+            font-size: 14px;
+            color: #1a2b2b;
+            background-color: #fdfdfd;
+        }
+
+        .form-control:focus {
+            border-color: #0a8585;
+            background-color: #fff;
+            box-shadow: 0 0 0 0.25rem rgba(10,133,133,0.15);
+        }
+
+        
+        .ms-btn {
+            width: 100%;
+            padding: 12px;
+            background: #0a8585;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            transition: 0.2s ease-in-out;
+            box-shadow: 0 4px 12px rgba(10, 133, 133, 0.2);
+        }
+
+        .ms-btn:hover {
+            background: #0d5c75;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 15px rgba(13, 92, 117, 0.25);
+        }
+
+        
+        
+        @media (max-width: 992px) {
+            .ms-main-wrapper {
+                margin-left: 80px;
+                width: calc(100% - 80px);
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .ms-main-wrapper {
+                margin-left: 0 !important;
+                width: 100% !important;
+                padding: 15px !important;
+            }
+            .ms-form-card {
+                padding: 18px;
+            }
+            .ms-title {
+                font-size: 19px;
+            }
+        }
+
+        @media (max-width: 468px) {
+            .ms-main-wrapper {
+                padding: 12px !important;
+                padding-bottom: 90px !important; 
+            }
+        }

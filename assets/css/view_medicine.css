@@ -1,0 +1,226 @@
+    body {
+            font-family: 'Inter', sans-serif;
+            background: #f4f8f8;
+            overflow-x: hidden;
+        }
+
+        .main-content {
+            margin-left: 260px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            width: calc(100% - 260px);
+        }
+
+
+        .page-header h1 {
+            font-size: 28px;
+            color: #d2ecec;
+            font-weight: 700;
+        }
+
+        .total-count-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .count-content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .count-content i {
+            font-size: 30px;
+            color: #0a8585;
+            background: #e0f2f2;
+            padding: 12px;
+            border-radius: 10px;
+        }
+
+        .search-section {
+            background: #fff;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .search-form {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .search-wrapper {
+            position: relative;
+            flex: 1;
+        }
+
+        .search-wrapper i {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6b7b7b;
+        }
+
+        .search-wrapper input {
+            padding-left: 35px;
+            border-radius: 8px;
+        }
+
+        .table-card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .medicine-img {
+            width: 45px;
+            height: 45px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        .btn-edit,
+        .btn-delete {
+            border: none;
+            padding: 6px 10px;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.2s;
+            text-decoration: none;
+        }
+
+        .btn-edit {
+            background: #e0f2f2;
+            color: #0a8585;
+        }
+
+        .btn-delete {
+            background: #ffe5e5;
+            color: #dc3545;
+        }
+
+        
+        .mobile-medicine-list {
+            display: none;
+        }
+
+        
+        @media (max-width: 768px) {
+            .main-content {
+                margin-left: 80px;
+                width: calc(100% - 80px);
+                padding: 15px;
+            }
+        }
+
+        
+        @media (max-width: 420px) {
+            .main-content {
+                margin-left: 0 !important;
+                width: 100% !important;
+                padding: 10px !important;
+                padding-bottom: 80px !important;
+                
+            }
+
+            .page-header h1 {
+                font-size: 20px !important;
+                text-align: center;
+            }
+
+            .page-header p {
+                font-size: 12px !important;
+                text-align: center;
+                margin-bottom: 15px;
+            }
+
+            .total-count-card {
+                display: block !important;
+                width: 100%;
+                padding: 12px;
+            }
+
+            
+            .search-form {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .search-wrapper {
+                width: 100%;
+            }
+
+            .search-form .btn {
+                width: 100% !important;
+                display: block;
+            }
+
+            
+            .table-responsive {
+                display: none !important;
+            }
+
+            .mobile-medicine-list {
+                display: block !important;
+            }
+
+            .med-mobile-card {
+                background: #fff;
+                border: 1px solid rgba(0, 0, 0, 0.06);
+                border-radius: 12px;
+                padding: 12px;
+                margin-bottom: 10px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+            }
+
+            .med-mobile-card-top {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                border-bottom: 1px solid #f1f5f5;
+                padding-bottom: 8px;
+                margin-bottom: 8px;
+            }
+
+            .med-mobile-details {
+                font-size: 12px;
+                color: #555;
+            }
+
+            .med-mobile-row {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 4px;
+            }
+
+            .med-mobile-actions {
+                display: flex;
+                justify-content: flex-end;
+                gap: 10px;
+                margin-top: 8px;
+                border-top: 1px dashed #eee;
+                padding-top: 8px;
+            }
+
+            .med-mobile-actions .btn-edit,
+            .med-mobile-actions .btn-delete {
+                flex: 1;
+                text-align: center;
+                padding: 8px;
+                font-size: 13px;
+            }
+        }
